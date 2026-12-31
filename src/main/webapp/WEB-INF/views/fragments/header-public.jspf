@@ -1,0 +1,9 @@
+<header class="site">
+  <div class="inner">
+    <h1>Student Feedback System</h1>
+    <nav>
+      <a href="${pageContext.request.contextPath}/index.jsp" class="${active == 'form' ? 'active' : ''}">Give Feedback</a>
+      <a href="${pageContext.request.contextPath}/login" class="${active == 'login' ? 'active' : ''}">Admin Login</a>
+    </nav>
+  </div>
+</header>

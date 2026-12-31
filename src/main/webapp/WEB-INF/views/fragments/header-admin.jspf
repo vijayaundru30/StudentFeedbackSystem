@@ -1,0 +1,13 @@
+<header class="site">
+  <div class="inner">
+    <h1>Student Feedback System &middot; Admin</h1>
+    <nav>
+      <span class="who">Signed in as <c:out value="${sessionScope.adminUser}"/></span>
+      <a href="${pageContext.request.contextPath}/viewFeedback" class="${active == 'view' ? 'active' : ''}">View Feedback</a>
+      <a href="${pageContext.request.contextPath}/summary" class="${active == 'summary' ? 'active' : ''}">Summary</a>
+      <form action="${pageContext.request.contextPath}/logout" method="post">
+        <button type="submit" class="linkbtn">Logout</button>
+      </form>
+    </nav>
+  </div>
+</header>
