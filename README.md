@@ -1,6 +1,6 @@
 # Student Feedback System
 
-Mini project from the **Full Stack Development** internship (SkillDzire / APSCHE) by Tejaswini Jetti,
+Mini project from the **Full Stack Development** by Vijaya Undru,
 University College of Engineering Narasaraopet, JNTUK.
 
 Students submit ratings and comments for a course and faculty through an online form. Every response is
@@ -100,7 +100,7 @@ Open `src/main/webapp/index.jsp`. At the top, edit the two comma-separated lists
 - CSV export neutralises cells starting with `=`, `+`, `-` or `@` so Excel does not run them as formulas.
 - Login is not encrypted unless Tomcat is served over HTTPS. Fine on `localhost`; use HTTPS if it is ever put on a network.
 
-## Test cases from the report (all supported)
+## Test cases
 
 TC-1 form loads - TC-2 valid submit - TC-3 empty name - TC-4 rating 0/6 - TC-5 bad email - TC-6 special characters -
 TC-7 row in DB - TC-8 view page - TC-9 summary page - TC-10 MySQL stopped gives a friendly error page - TC-11 SQL injection string - TC-12 mobile layout at 360 px.
